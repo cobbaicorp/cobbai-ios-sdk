@@ -1,0 +1,32 @@
+Cobbai iOS SDK — Proprietary License
+
+Copyright (c) 2026 Cobbai. All rights reserved.
+
+1. Grant. Cobbai grants you a non-exclusive, non-transferable, revocable license to install and use
+   this software (the "SDK"), in object or source form as distributed, solely to integrate Cobbai
+   services into your own applications and to distribute it as part of those applications, for as
+   long as you hold a valid agreement with Cobbai for those services.
+
+2. Restrictions. Except as expressly permitted above or by applicable law, you may not: (a) copy,
+   modify, translate or create derivative works of the SDK; (b) distribute, sublicense, sell, rent
+   or otherwise make the SDK available on its own or as part of a software development kit,
+   library or product that competes with Cobbai; (c) use the SDK to access any service other than
+   Cobbai's; (d) remove or alter any proprietary notice in the SDK.
+
+3. Ownership. The SDK is licensed, not sold. Cobbai retains all right, title and interest in and to
+   the SDK, including all intellectual property rights.
+
+4. Termination. This license ends automatically when your agreement with Cobbai ends or if you
+   breach its terms. You must then stop using the SDK and remove it from future releases of your
+   applications.
+
+5. No warranty. THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT, EXCEPT AS OTHERWISE PROVIDED IN YOUR AGREEMENT WITH COBBAI.
+
+6. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, COBBAI SHALL NOT BE LIABLE FOR
+   ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OF OR INABILITY
+   TO USE THE SDK, EXCEPT AS OTHERWISE PROVIDED IN YOUR AGREEMENT WITH COBBAI.
+
+7. Agreement. If you have a separate agreement with Cobbai covering the SDK, that agreement
+   prevails over this license where they conflict.
