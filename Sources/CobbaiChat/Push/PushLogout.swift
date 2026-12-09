@@ -188,6 +188,7 @@ struct HTTPPushLogoutSender: PushLogoutSender {
             "provider": registration.provider,
             "unregister_secret": registration.secret,
             "sdk_version": SDKVersion.current,
+            "sdk_name": SDKVersion.name,
         ]).utf8)
         return request
     }

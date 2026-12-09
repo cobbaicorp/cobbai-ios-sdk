@@ -2,6 +2,10 @@
 
 All notable changes to the Cobbai Chat iOS SDK. Versions follow [semantic versioning](https://semver.org).
 
+## 1.0.1 — 2026-12-09
+
+- The SDK tells the Cobbai server its name (`ios`) next to its version, so that the server can tell it apart from other Cobbai SDKs with the same version number.
+
 ## 1.0.0 — 2026-12-08
 
 First release.

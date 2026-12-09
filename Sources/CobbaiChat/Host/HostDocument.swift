@@ -17,6 +17,7 @@ enum HostDocument {
             ("embed_version", "v2"),
             ("mode", "mobile_sdk"),
             ("sdk_version", SDKVersion.current),
+            ("sdk_name", SDKVersion.name),
         ]
         .map { "\(formEncode($0.0))=\(formEncode($0.1))" }
         .joined(separator: "&")
